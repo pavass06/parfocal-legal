@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ParFocal — Installer</title>
+<meta name="description" content="Installer ParFocal sur iPhone (App Store) ou Android (Google Play). Une application de lecture, un mot à la fois.">
+<link rel="canonical" href="https://parfocal.fr/app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ParFocal">
+<meta property="og:title" content="ParFocal — Installer">
+<meta property="og:description" content="Installer ParFocal sur iPhone (App Store) ou Android (Google Play). Une application de lecture, un mot à la fois.">
+<meta property="og:url" content="https://parfocal.fr/app/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://parfocal.fr/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ParFocal icon: a white lens around a red dot, on a red-to-black gradient.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../_style.css">
+<style>.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0 40px}.badges img{display:block}.badges .as{height:48px;width:auto}.badges .gp{height:71px;width:auto}</style>
+<script>
+  // ─────────────────────────────────────────────────────────────────────────
+  // The two lines to change. Everything else on this page follows from them.
+  //
+  //   IOS_DESTINATION      "https://apps.apple.com/app/idXXXXXXXXX"
+  //   ANDROID_DESTINATION  "https://play.google.com/store/apps/details?id=com.pavass.parfocal"
+  //                        "" keeps the Android « bientôt » card until Play is live.
+  // "" keeps the iPhone « bientôt » card until the App Store page is live.
+  //
+  // parfocal.fr/app is the only address ever printed, shared or encoded in a
+  // QR code. A phone is sent to its own store; a computer sees both choices.
+  // An already-printed QR keeps working on both platforms.
+  // ─────────────────────────────────────────────────────────────────────────
+  var IOS_DESTINATION = "https://apps.apple.com/fr/app/id6824851247";
+  var ANDROID_DESTINATION = "https://play.google.com/store/apps/details?id=com.pavass.parfocal";
+
+  var ua = navigator.userAgent || "";
+  var isAndroid = /android/i.test(ua);
+  var isIOS = /iphone|ipad|ipod/i.test(ua) ||
+    (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1); // iPadOS reports as a Mac
+  if (isIOS && IOS_DESTINATION) { window.location.replace(IOS_DESTINATION); }
+  if (isAndroid && ANDROID_DESTINATION) { window.location.replace(ANDROID_DESTINATION); }
+  document.documentElement.className = isAndroid ? "is-android" : (isIOS ? "is-ios" : "");
+</script>
+</head>
+<body>
+<main>
+  <p class="brand">ParFocal<span>.</span></p>
+  <p class="tagline">One word at a time.</p>
+
+  <h1>Installer ParFocal</h1>
+
+  <div class="lede">
+    <p><strong>ParFocal est disponible, gratuit.</strong> Sur un téléphone, ce
+    lien vous envoie directement au bon magasin. Sinon, choisissez ci-dessous.
+    Passez toujours par ce lien, pas par une recherche dans le magasin : d'autres
+    apps aux noms proches n'ont rien à voir avec ParFocal.</p>
+  </div>
+
+  <div class="stores badges">
+    <a href="https://apps.apple.com/fr/app/id6824851247"><img class="as" src="../badge-app-store.svg" alt="Télécharger dans l'App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.pavass.parfocal"><img class="gp" src="../badge-google-play.png" alt="Disponible sur Google Play"></a>
+  </div>
+
+  <h2>Vous avez reçu un lien ou un QR code ?</h2>
+  <p>Il pointe vers cette page, et c'est voulu. Le lien ne change jamais —
+  seule sa destination change : l'App Store sur iPhone, Google Play sur Android. Un QR code imprimé
+  fonctionne sur les deux.</p>
+
+  <hr>
+  <footer>
+    <p><a href="../aide.html">Aide</a> ·
+    <a href="../confidentialite.html">Confidentialité</a> ·
+    <a href="../conditions.html">Conditions</a> ·
+    <a href="../mentions-legales.html">Mentions légales</a></p>
+    <p>ParFocal — un projet indépendant.</p>
+  </footer>
+</main>
+</body>
+</html>
